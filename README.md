@@ -9,6 +9,15 @@ Zerre is a desktop assistant for files, notes, tasks and focus. This repository 
 | Linux | [0.4.0-alpha.6](https://github.com/neuraparse/zerre/releases/tag/desktop-v0.4.0-preview.20261203) | DEB, RPM and Ubuntu 22.04 offline kits for x86-64 and ARM64. [Older AppImage and Arch / Omarchy packages](https://github.com/neuraparse/zerre/releases/tag/desktop-v0.3.0) |
 | Browser | [Open Zerre](https://zerre.app/app/) | The browser edition works offline after the first visit |
 
+## Windows and Linux appearance preview
+
+In the 0.4.0-alpha.8 development version, you can change Nokta’s ears, whiskers and accessories or give Güneş rays and a halo. These previews were captured from the app interface in Chromium.
+
+| Preview | Mascot settings | Güneş in motion |
+| --- | --- | --- |
+| Windows · English · light | [Wide window](previews/desktop-alpha8/windows-settings.png) | [Play GIF](previews/desktop-alpha8/windows-sun.gif) |
+| Linux · Türkçe · dark | [Compact window](previews/desktop-alpha8/linux-settings.png) | [GIF’i oynat](previews/desktop-alpha8/linux-sun.gif) |
+
 ## Verify a download
 
 Download the package, its release’s **SHA256SUMS** and **SHA256SUMS.sig**, and the [release signing key file](https://raw.githubusercontent.com/neuraparse/zerre/main/release-signers). The signing key is listed on [the publisher’s GitHub account](https://github.com/neuraparse.keys) and has the ED25519 fingerprint `SHA256:/KRyWtuAz5IzM5B/EDhlbCQ97hz2VDdoluzuG8iFqXo`.
@@ -28,6 +37,8 @@ The direct Mac applications carry ad hoc signatures and have no Apple notarizati
 ## Türkçe
 
 Mac’te ilk seçenek [Mac App Store](https://apps.apple.com/app/id6832377467). Doğrudan indirmek için [Mac 1.6.0 sürümünü](https://github.com/neuraparse/zerre/releases/tag/v1.6.0) veya [Windows alfa 7 ve Linux alfa 6 ön sürümünü](https://github.com/neuraparse/zerre/releases/tag/desktop-v0.4.0-preview.20261203) aç. Her iki sürümde de yayıncı anahtarıyla imzalanmış SHA-256 listesi bulunur. Cihazına uygun paketi ve kurulum adımlarını [Türkçe indirme sayfasında](https://zerre.app/tr/download/) bulabilirsin.
+
+Alfa 8 geliştirme sürümündeki Nokta ve Güneş’i [Windows ve Linux görünüm önizlemelerinde](#windows-and-linux-appearance-preview) görebilirsin.
 
 ## Contact
 
